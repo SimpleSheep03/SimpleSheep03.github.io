@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Moon, Sun } from "lucide-react";
 import { nav, profile } from "../data";
 
 export function useTheme() {
@@ -92,8 +93,9 @@ export default function Sidebar() {
         <a className="ul" href={`mailto:${profile.email}`}>
           Email
         </a>
-        <button onClick={toggle} className="ul muted" aria-label="Toggle colour theme">
-          {dark ? "Light mode" : "Dark mode"}
+        <button onClick={toggle} className="pill gap-2 !text-[13px]" aria-label="Toggle colour theme">
+          {dark ? <Sun size={14} /> : <Moon size={14} />}
+          {dark ? "Light" : "Dark"}
         </button>
       </div>
     </aside>
