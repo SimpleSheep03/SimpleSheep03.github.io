@@ -4,7 +4,7 @@ Single-page portfolio. React 18 + TypeScript + Vite + Tailwind CSS + Framer Moti
 
 ## Edit content
 
-All text lives in `src/data.ts` (profile, stats, about, experience, projects, skills, achievements, education, nav). The resume PDF is `public/Sambhav_Sinha_Resume.pdf`; replace the file to update the download.
+Facts live in `src/data.ts` (profile, experience, projects, skills, achievements, education). The five chapters, their headlines and what each shows are in `src/chapters.tsx`. The resume PDF is `public/Sambhav_Sinha_Resume.pdf`; replace the file to update the download.
 
 ## Run locally
 
