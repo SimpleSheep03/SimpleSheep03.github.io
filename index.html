@@ -18,13 +18,12 @@
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
     <script>
       try {
-        var t = localStorage.getItem("theme");
-        var dark = t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches);
-        if (dark) document.documentElement.classList.add("dark");
+        // Light by default; dark only when the visitor chose it with the toggle.
+        if (localStorage.getItem("theme") === "dark") document.documentElement.classList.add("dark");
       } catch (e) {}
     </script>
-    <script type="module" crossorigin src="/assets/index-DPErBQak.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DMMFXp1y.css">
+    <script type="module" crossorigin src="/assets/index-BnmMBtFl.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-HN28Gkre.css">
   </head>
   <body>
     <div id="root"></div>
