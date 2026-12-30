@@ -96,6 +96,20 @@ body {
     border: 1px solid var(--rule);
     background: var(--wash);
   }
+  .pill-strong {
+    @apply inline-flex items-center gap-2 rounded-full border px-4 py-2 text-[13.5px] font-semibold transition-all duration-200;
+    border-color: var(--fg);
+    color: var(--fg);
+  }
+  .pill-strong:hover,
+  .pill-strong[aria-expanded="true"] {
+    background: var(--fg);
+    color: var(--bg);
+  }
+  .pill-strong:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
   .pill {
     @apply inline-flex items-center rounded-full border px-3 py-1 text-sm transition-colors;
     border-color: var(--rule);

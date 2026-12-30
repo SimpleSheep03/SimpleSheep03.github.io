@@ -21,7 +21,7 @@ export default function Experience() {
                   </h3>
                   <p className="muted mt-2 max-w-2xl text-[15px] leading-relaxed">{job.summary}</p>
                   {job.bullets.length > 1 ? (
-                    <Disclosure className="mt-3">
+                    <Disclosure className="mt-4" variant="button" label="Show details" closeLabel="Hide details">
                       <ul className="space-y-2.5 text-[15px] leading-relaxed">
                         {job.bullets.map((b) => (
                           <li key={b} className="flex gap-3">
