@@ -17,15 +17,10 @@ npm run preview    # serve dist/ on http://localhost:4173
 
 ## Deploy for free (GitHub Pages)
 
-The site is published from the `gh-pages` branch (no GitHub Actions runners needed). One command builds and pushes it:
+Two ways to publish, both free:
 
-```bash
-npm run deploy
-```
-
-One-time setup, already done: repo `SimpleSheep03.github.io`, and in **Settings → Pages** the source is "Deploy from a branch", branch `gh-pages`, folder `/ (root)`. The site is at https://simplesheep03.github.io/. Each `npm run deploy` goes live within a minute or two.
-
-Keep committing source changes to `main` as usual; `gh-pages` only ever holds the built files.
+1. **Automatic (current setup).** Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site and deploys it. Pages source in **Settings → Pages** is "GitHub Actions". Live at https://simplesheep03.github.io/.
+2. **Manual fallback.** If an Actions run sits in "queued" for a long time, run `npm run deploy`: it builds and pushes `dist/` to the `gh-pages` branch. To make that branch the source, set **Settings → Pages → Source** to "Deploy from a branch", branch `gh-pages`, folder `/ (root)`.
 
 ### Custom domain (optional, also free apart from the domain itself)
 

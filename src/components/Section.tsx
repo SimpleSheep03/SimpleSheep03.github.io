@@ -1,19 +1,22 @@
 import type { ReactNode } from "react";
 import Reveal from "./Reveal";
 
-type Props = { id: string; eyebrow: string; title: string; intro?: string; children: ReactNode };
+type Props = { id: string; index: string; title: string; intro?: string; children: ReactNode };
 
-export default function Section({ id, eyebrow, title, intro, children }: Props) {
+/** A section with a hairline rule, a small mono index on the left and a serif title. */
+export default function Section({ id, index, title, intro, children }: Props) {
   return (
-    <section id={id} className="scroll-mt-24 py-16 sm:py-24">
-      <div className="container-x">
-        <Reveal>
-          <p className="eyebrow mb-2">{eyebrow}</p>
-          <h2 className="section-title">{title}</h2>
-          {intro ? <p className="muted mt-3 max-w-2xl text-base leading-relaxed">{intro}</p> : null}
-        </Reveal>
-        <div className="mt-10">{children}</div>
-      </div>
+    <section id={id} className="rule-t scroll-mt-20 py-14 sm:py-20">
+      <Reveal>
+        <div className="grid gap-4 sm:grid-cols-[6rem_1fr] sm:gap-8">
+          <p className="label pt-2">{index}</p>
+          <div>
+            <h2 className="serif text-3xl font-medium sm:text-4xl">{title}</h2>
+            {intro ? <p className="muted mt-3 max-w-xl text-[15px] leading-relaxed">{intro}</p> : null}
+          </div>
+        </div>
+      </Reveal>
+      <div className="mt-10 sm:pl-[8rem]">{children}</div>
     </section>
   );
 }

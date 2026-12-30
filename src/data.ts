@@ -102,6 +102,7 @@ export type Project = {
   code?: string;
   kind: "featured" | "work" | "other";
   metric?: string;
+  image?: string;
 };
 
 export const projects: Project[] = [
@@ -119,6 +120,7 @@ export const projects: Project[] = [
     code: "https://github.com/SimpleSheep03/codeSync",
     kind: "featured",
     metric: "90+ users · 470+ contests · rated 4.59/5",
+    image: "/projects/codesync.jpg",
   },
   {
     name: "Eureka",
@@ -133,6 +135,7 @@ export const projects: Project[] = [
     live: "https://eureka-omega.vercel.app/",
     code: "https://github.com/SimpleSheep03/Eureka",
     kind: "featured",
+    image: "/projects/eureka.jpg",
   },
   {
     name: "Shiprocket courier integration",
@@ -224,7 +227,7 @@ export const education = [
 ];
 
 export const nav = [
-  { id: "about", label: "About" },
+  { id: "intro", label: "Intro" },
   { id: "experience", label: "Experience" },
   { id: "projects", label: "Projects" },
   { id: "skills", label: "Skills" },

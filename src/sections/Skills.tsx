@@ -4,23 +4,23 @@ import { skills } from "../data";
 
 export default function Skills() {
   return (
-    <Section id="skills" eyebrow="04. Skills" title="What I work with" intro="Everything here has been used in production or in a shipped project, not just in coursework.">
-      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+    <Section id="skills" index="03" title="Toolkit" intro="Everything here has been used in production or in a shipped project, not only in coursework.">
+      <dl>
         {skills.map((g, i) => (
-          <Reveal key={g.group} delay={i * 0.05} className="h-full">
-            <div className="card card-hover h-full p-6">
-              <h3 className="font-mono text-xs uppercase tracking-[0.18em] text-accent-600 dark:text-accent-400">{g.group}</h3>
-              <div className="mt-4 flex flex-wrap gap-2">
+          <Reveal key={g.group} delay={Math.min(i * 0.04, 0.16)}>
+            <div className="rule-soft-b grid gap-1 py-5 sm:grid-cols-[9.5rem_1fr] sm:gap-8">
+              <dt className="label pt-1">{g.group}</dt>
+              <dd className="flex flex-wrap gap-x-2 gap-y-2">
                 {g.items.map((s) => (
-                  <span key={s} className="chip hover:border-accent-500/50 hover:text-accent-600 dark:hover:text-accent-300">
+                  <span key={s} className="pill">
                     {s}
                   </span>
                 ))}
-              </div>
+              </dd>
             </div>
           </Reveal>
         ))}
-      </div>
+      </dl>
     </Section>
   );
 }
