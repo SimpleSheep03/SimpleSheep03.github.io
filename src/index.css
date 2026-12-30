@@ -47,9 +47,9 @@ body {
 
 @layer components {
   .serif {
-    font-family: Fraunces, "Iowan Old Style", Georgia, serif;
-    font-variation-settings: "opsz" 144;
-    letter-spacing: -0.015em;
+    font-family: "Source Serif 4", "Iowan Old Style", Georgia, serif;
+    font-variation-settings: "opsz" 60;
+    letter-spacing: -0.01em;
   }
   .label {
     @apply font-mono text-[11px] uppercase tracking-[0.18em];

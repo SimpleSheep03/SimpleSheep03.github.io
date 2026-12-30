@@ -35,7 +35,7 @@ export default function App() {
             <Contact />
             <footer className="rule-t muted flex flex-col gap-2 py-8 text-xs sm:flex-row sm:items-center sm:justify-between">
               <p>
-                © {new Date().getFullYear()} {profile.name}. Set in Fraunces and Inter. Built with React and Vite, hosted on GitHub Pages.
+                © {new Date().getFullYear()} {profile.name}. Set in Source Serif and Inter. Built with React and Vite, hosted on GitHub Pages.
               </p>
               <a href="#top" className="ul">
                 Back to top

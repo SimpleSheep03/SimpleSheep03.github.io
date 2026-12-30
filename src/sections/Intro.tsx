@@ -23,7 +23,7 @@ export default function Intro() {
       </Reveal>
 
       <Reveal delay={0.15}>
-        <Disclosure label="A little more about me" closeLabel="Less about me" className="mt-10">
+        <Disclosure label="A little more about me" closeLabel="Less about me" className="mt-10" variant="button">
           <div className="max-w-2xl space-y-4 text-[15.5px] leading-relaxed">
             {about.map((p) => (
               <p key={p.slice(0, 24)}>{p}</p>
