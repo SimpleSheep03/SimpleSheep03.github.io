@@ -4,7 +4,7 @@ import { about, stats } from "../data";
 
 export default function Intro() {
   return (
-    <section id="intro" className="scroll-mt-20 pb-14 pt-4 sm:pb-20 lg:pt-16">
+    <section id="intro" className="scroll-mt-20 border-t pb-14 pt-10 sm:pb-20 lg:border-0 lg:pt-16" style={{ borderColor: "var(--rule)" }}>
       <Reveal>
         <p className="serif text-[1.65rem] leading-[1.3] sm:text-[2.1rem] lg:text-[2.4rem]">
           I build backend systems that stay correct when partners time out, queues replay and traffic spikes.

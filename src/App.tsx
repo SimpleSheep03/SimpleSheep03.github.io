@@ -23,7 +23,7 @@ export default function App() {
       </a>
       <div id="top" className="mx-auto max-w-page px-6 sm:px-10">
         <div className="lg:grid lg:grid-cols-[minmax(0,19rem)_minmax(0,1fr)] lg:gap-24">
-          <div className="pt-14 lg:pt-0">
+          <div className="pb-10 pt-10 lg:pb-0 lg:pt-0">
             <Sidebar />
           </div>
           <main className="min-w-0">

@@ -52,9 +52,15 @@ export default function Sidebar() {
   return (
     <aside className="lg:sticky lg:top-0 lg:flex lg:h-screen lg:flex-col lg:justify-between lg:py-16">
       <div>
-        <a href="#top" className="serif block text-4xl font-medium leading-none sm:text-5xl">
-          {profile.name}
-        </a>
+        <div className="flex items-start justify-between gap-4">
+          <a href="#top" className="serif block text-4xl font-medium leading-none sm:text-5xl">
+            {profile.name}
+          </a>
+          <button onClick={toggle} className="pill gap-2 !text-[13px] lg:hidden" aria-label="Toggle colour theme">
+            {dark ? <Sun size={14} /> : <Moon size={14} />}
+            {dark ? "Light" : "Dark"}
+          </button>
+        </div>
         <p className="mt-4 text-lg">{profile.role}</p>
         <p className="muted mt-1 text-[15px]">
           {profile.location} · <span className="font-mono text-sm tabular-nums">{time}</span> local
@@ -80,7 +86,7 @@ export default function Sidebar() {
         </nav>
       </div>
 
-      <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm lg:mt-0">
+      <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm lg:mt-0">
         <a className="ul" href={profile.links.github} target="_blank" rel="noreferrer">
           GitHub
         </a>
@@ -93,7 +99,7 @@ export default function Sidebar() {
         <a className="ul" href={`mailto:${profile.email}`}>
           Email
         </a>
-        <button onClick={toggle} className="pill gap-2 !text-[13px]" aria-label="Toggle colour theme">
+        <button onClick={toggle} className="pill hidden gap-2 !text-[13px] lg:inline-flex" aria-label="Toggle colour theme">
           {dark ? <Sun size={14} /> : <Moon size={14} />}
           {dark ? "Light" : "Dark"}
         </button>
