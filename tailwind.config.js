@@ -5,15 +5,19 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        serif: ["Playfair Display", "Iowan Old Style", "Georgia", "serif"],
-        sans: ["Source Sans 3", "ui-sans-serif", "system-ui", "-apple-system", "Segoe UI", "Roboto", "sans-serif"],
+        serif: ["Fraunces", "Iowan Old Style", "Georgia", "serif"],
+        sans: ["Inter", "ui-sans-serif", "system-ui", "-apple-system", "Segoe UI", "Roboto", "sans-serif"],
+        mono: ["IBM Plex Mono", "ui-monospace", "SFMono-Regular", "Menlo", "monospace"],
       },
       colors: {
         paper: "var(--bg)",
         ink: "var(--fg)",
         mute: "var(--muted)",
         rule: "var(--rule)",
+        accent: "var(--accent)",
       },
+      maxWidth: { page: "1180px" },
+      transitionTimingFunction: { out: "cubic-bezier(0.22, 1, 0.36, 1)" },
     },
   },
   plugins: [],

@@ -39,6 +39,7 @@ export type Experience = {
   team?: string;
   period: string;
   location: string;
+  summary: string;
   bullets: string[];
   tags: string[];
 };
@@ -50,6 +51,7 @@ export const experience: Experience[] = [
     team: "Logistics, 3P Integrations",
     period: "Jul 2026 – Present",
     location: "Bengaluru",
+    summary: "Owned the Shiprocket courier integration end to end across 11 microservices, and designed the auto-cancellation flow and two Go services around it.",
     bullets: [
       "Integrated Shiprocket, a third-party logistics partner, end to end across 11 microservices covering shipment creation, cancellation, live tracking and labels; authored 5 design docs and scaled it to 7,000+ shipments in its first month.",
       "Engineered an automatic cancellation flow that safely cleans up timed-out partner shipments instead of risking duplicates by retrying; handled 1,196 requests in a 24-hour partner slowdown with zero duplicates.",
@@ -64,6 +66,7 @@ export const experience: Experience[] = [
     team: "Logistics, Mid Mile",
     period: "Jan 2026 – Jun 2026",
     location: "Bengaluru",
+    summary: "A new truck-trip type across 2,000+ routes, 141 lost shipment records recovered, a P0 security fix, and 10+ production tasks across 5 services.",
     bullets: [
       "Introduced a new truck-trip type for parcels moving from pickup hubs to sorting centres across 2,000+ routes, including validation rules, transport-company matching and admin-panel support across 3 services.",
       "Delivered 10+ production tasks across 5 logistics services: recovered 141 lost shipment records, fixed a high-priority security flaw, cut repeated service calls, and redesigned 7 event handlers with the Strategy pattern.",
@@ -76,6 +79,7 @@ export const experience: Experience[] = [
     team: "Data Pipeline team",
     period: "May 2025 – Jul 2025",
     location: "Gurgaon",
+    summary: "ETL pipelines with 5+ connectors, 20+ workflow actions and 5+ event triggers, tested with 50+ unit tests.",
     bullets: [
       "Developed ETL pipelines with 5+ connectors for SaaS apps and databases, with pagination and JSON conversion.",
       "Automated workflows with 20+ connector actions and 5+ event triggers; fixed 5+ critical bugs using logs and stack traces, and tested 10+ pipelines with 50+ unit tests.",
@@ -87,6 +91,7 @@ export const experience: Experience[] = [
     role: "Teaching Assistant",
     period: "Jan 2025 – Dec 2025",
     location: "Prayagraj",
+    summary: "Taught DSA and competitive programming to 50+ students and helped organise 2 practice contests.",
     bullets: ["Taught DSA and competitive programming to 50+ students and helped organise 2 practice contests."],
     tags: ["DSA", "C++", "Mentoring"],
   },
