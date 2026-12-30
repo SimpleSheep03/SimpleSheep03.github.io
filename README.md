@@ -17,16 +17,15 @@ npm run preview    # serve dist/ on http://localhost:4173
 
 ## Deploy for free (GitHub Pages)
 
-1. Create a public GitHub repo named exactly `SimpleSheep03.github.io` (your username + `.github.io`). That makes the site live at `https://simplesheep03.github.io/` with no path prefix.
-2. Push this folder to it (`main` branch):
-   ```bash
-   git remote add origin https://github.com/SimpleSheep03/SimpleSheep03.github.io.git
-   git push -u origin main
-   ```
-3. In the repo: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-4. The workflow in `.github/workflows/deploy.yml` builds and deploys on every push to `main`. First deploy takes about a minute.
+The site is published from the `gh-pages` branch (no GitHub Actions runners needed). One command builds and pushes it:
 
-If you would rather use a project repo (for example `portfolio`), set `base: "/portfolio/"` in `vite.config.ts` and the site will be at `https://simplesheep03.github.io/portfolio/`.
+```bash
+npm run deploy
+```
+
+One-time setup, already done: repo `SimpleSheep03.github.io`, and in **Settings → Pages** the source is "Deploy from a branch", branch `gh-pages`, folder `/ (root)`. The site is at https://simplesheep03.github.io/. Each `npm run deploy` goes live within a minute or two.
+
+Keep committing source changes to `main` as usual; `gh-pages` only ever holds the built files.
 
 ### Custom domain (optional, also free apart from the domain itself)
 
